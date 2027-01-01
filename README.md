@@ -1,4 +1,4 @@
-# NHL 2004 - XBE Recomp
+# XBE Hockey 2004 - Xbox Static Recompilation
 
 An unofficial native PC port of the original Xbox version of NHL 2004 NTSC USA version, with extended graphics options and other enhancements.
 
